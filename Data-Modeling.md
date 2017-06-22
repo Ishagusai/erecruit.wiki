@@ -31,5 +31,19 @@
 |timestamp      |time      |    |
 |latestdoj      |date      |    |
 
+### Table 4 : Applicants
+
+Columns        | Type           |   |
+| ------------- |:-------------:| -----:|
+|userid      |String | PrimaryKey |
+|primaryskill      | String      |   |
+|secskill1      |String      |   |
+| secskill2      |String     |    |
+| experience      |int      |    |
+|registrationdate      |date      |    |
+|noticeperiod     |int     |    |
+|linkedinurl     |String     |    |
+
+
 
 
