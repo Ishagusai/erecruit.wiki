@@ -1,4 +1,4 @@
-Enterprise Recruitment App:
+# Enterprise Recruitment App:
 
 Job Application Part
 (1.) The end user should login using his/her linked-in credentials.
