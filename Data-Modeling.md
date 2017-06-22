@@ -30,6 +30,8 @@
 |comments      | String      |    |
 |timestamp      |time      |    |
 |latestdoj      |date      |    |
+|editedby     |String     |    |
+
 
 ### Table 4 : Applicants
 
