@@ -1,6 +1,7 @@
 # Enterprise Recruitment App:
 
 Job Application Part
+
 (1.) The end user should login using his/her linked-in credentials.
 
 (2.) He can see open vacancies
