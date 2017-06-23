@@ -1,20 +1,20 @@
 ### Table 1 : Users
 | Columns        | Type           |   |
 | ------------- |:-------------:| -----:|
-| userid      | String | PrimaryKey |
-| name      | String      |    |
+| userid      | varchar(255) | PrimaryKey |
+| name      | varchar(255)      |    |
 
 ### Table 2 : Openings
 
 | Columns        | Type           |   |
 | ------------- |:-------------:| -----:|
-| openingid      | String | PrimaryKey |
+| openingid      | varchar(255) | PrimaryKey |
 | summary      | String      |    |
 | vacancy      | int      |    |
-| primaryskill      | String      |    |
-| secskill1      | String      |    |
-| secskill2      | String      |    |
-| designation      | String      |    |
+| primaryskill      | varchar(255)      |    |
+| secskill1      | varchar(255)      |    |
+| secskill2      | varchar(255)      |    |
+| designation      | varchar(255)      |    |
 | experience      | int      |    |
 | state      | String      |    |
 | createdby      | String      |    |
@@ -23,12 +23,12 @@
 
  Columns        | Type           |   |
 | ------------- |:-------------:| -----:|
-| jobapplicationid      | String | PrimaryKey |
-| userid      | String      |  ForeignKey  |
-| openingid      | int      |  ForeignKey  |
+| jobapplicationid      | varchar(255) | PrimaryKey |
+| userid      | varchar(255)      |  ForeignKey  |
+| openingid      | varchar(255)      |  ForeignKey  |
 | applicationdate      |date      |    |
-| status      | String      |    |
-|comments      | String      |    |
+| status      | varchar(255)      |    |
+|comments      | varchar(255)      |    |
 |timestamp      |time      |    |
 |latestdoj      |date      |    |
 |editedby     |String     |    |
@@ -38,14 +38,14 @@
 
 Columns        | Type           |   |
 | ------------- |:-------------:| -----:|
-|userid      |String | PrimaryKey |
-|primaryskill      | String      |   |
-|secskill1      |String      |   |
-| secskill2      |String     |    |
+|userid      |varchar(255) | PrimaryKey |
+|primaryskill      | varchar(255)      |   |
+|secskill1      |varchar(255)      |   |
+| secskill2      |varchar(255)     |    |
 | experience      |int      |    |
 |registrationdate      |date      |    |
 |noticeperiod     |int     |    |
-|linkedinurl     |String     |    |
+|linkedinurl     |varchar(255)     |    |
 
 
 
