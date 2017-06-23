@@ -11,6 +11,7 @@
 | openingid      | String | PrimaryKey |
 | summary      | String      |    |
 | vacancy      | int      |    |
+| primaryskill      | String      |    |
 | secskill1      | String      |    |
 | secskill2      | String      |    |
 | designation      | String      |    |
