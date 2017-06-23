@@ -9,15 +9,15 @@
 | Columns        | Type           |   |
 | ------------- |:-------------:| -----:|
 | openingid      | varchar(255) | PrimaryKey |
-| summary      | String      |    |
+| summary      | varchar(255)      |    |
 | vacancy      | int      |    |
 | primaryskill      | varchar(255)      |    |
 | secskill1      | varchar(255)      |    |
 | secskill2      | varchar(255)      |    |
 | designation      | varchar(255)      |    |
 | experience      | int      |    |
-| state      | String      |    |
-| createdby      | String      |    |
+| state      | varchar(255)      |    |
+| createdby      | varchar(255)      |    |
 
 ### Table 3 : Jobapplications
 
